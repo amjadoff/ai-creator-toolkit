@@ -1,0 +1,29 @@
+{
+  "name": "ai-creator-toolkit",
+  "description": "أدوات Claude لصنّاع المحتوى العربي، من أمجد (@amjad.mp4). Claude skills for Arabic content creators.",
+  "version": "1.0.0",
+  "owner": {
+    "name": "Amjad Rashid",
+    "url": "https://github.com/amjadoff"
+  },
+  "plugins": [
+    {
+      "name": "copy-style",
+      "displayName": "Copy Style",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/amjadoff/claude-copy-style.git",
+        "ref": "v1.1.0"
+      },
+      "description": "انسخ ستايل أي فيديو: Claude بيقرا الفيديو لقطة لقطة، بيكتبلك كرت الستايل (الألوان بأكوادها، الخط، الحركة، الإيقاع، الحركات المميزة) وبيعملك فيديو جديد بنفس الشكل. Copy any video's editing style into a style card and a brand new example video.",
+      "category": "video",
+      "tags": ["video", "editing", "style", "motion-graphics", "arabic", "content-creation"],
+      "author": {
+        "name": "Amjad Rashid",
+        "url": "https://github.com/amjadoff"
+      },
+      "homepage": "https://github.com/amjadoff/claude-copy-style",
+      "license": "MIT"
+    }
+  ]
+}
