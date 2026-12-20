@@ -34,7 +34,7 @@
 <td width="96" align="center" valign="top"><img src="assets/copy-style-icon.png" width="80" alt="Copy Style"></td>
 <td valign="top">
 
-### Copy Style · انسخ الستايل `v1.1.0`
+### انسخ الستايل · Copy Style `v1.1.0`
 
 عطي Claude أي فيديو مونتاجه عجبك: بيقراه لقطة لقطة، بيكتبلك **كرت الستايل** (الألوان بأكوادها، الخط، الحركة، الإيقاع، والحركات المميزة) وبيعملك **فيديو جديد بنفس الشكل** عن موضوعك انت.
 
@@ -58,7 +58,7 @@
 
 ### 1️⃣ ضيف المتجر: مرة وحدة بس
 
-**من claude.ai أو تطبيق Claude:** Customize ← Plugins ← Add ← **Add marketplace**، والصق هذا:
+افتح **claude.ai** أو تطبيق Claude، ادخل على **Customize** ثم **Plugins**، اضغط **Add** ثم **Add marketplace**، والصق هذا:
 
 <div dir="ltr">
 
@@ -132,7 +132,7 @@ Or in one step:
 
 أنا **أمجد رشيد**، مهندس ذكاء اصطناعي و Data Scientist. بعلّم الناس يشتغلوا مع الذكاء الاصطناعي و Claude بالعربي، خطوة بخطوة، وبحوّل اللي بتعلّمه لأدوات جاهزة بهالمتجر.
 
-كل أداة بتنزل أول شي على **[انستغرام @amjad.mp4](https://www.instagram.com/amjad.mp4/)** و **[يوتيوب](https://www.youtube.com/@amjad-rashid)**. إذا فادتك، اعطي المتجر ⭐ حتى يوصل لناس أكتر.
+كل أداة بتنزل أول شي على **[انستغرام <span dir="ltr">@amjad.mp4</span>](https://www.instagram.com/amjad.mp4/)** و **[يوتيوب](https://www.youtube.com/@amjad-rashid)**. إذا فادتك، اعطي المتجر ⭐ حتى يوصل لناس أكتر.
 
 </div>
 
