@@ -34,7 +34,7 @@
 <td width="96" align="center" valign="top"><img src="assets/copy-style-icon.png" width="80" alt="Copy Style"></td>
 <td valign="top">
 
-### انسخ الستايل · Copy Style `v1.1.0`
+### انسخ الستايل · Copy Style `v1.1.1`
 
 عطي Claude أي فيديو مونتاجه عجبك: بيقراه لقطة لقطة، بيكتبلك **كرت الستايل** (الألوان بأكوادها، الخط، الحركة، الإيقاع، والحركات المميزة) وبيعملك **فيديو جديد بنفس الشكل** عن موضوعك انت.
 
@@ -149,7 +149,7 @@ A Claude plugin marketplace of free, open-source tools for Arabic content creato
 
 | Tool | What it does | Install |
 | --- | --- | --- |
-| **Copy Style** `v1.1.0` | Reads any video frame by frame, writes its style card (hex colours, type, motion, rhythm, signature moves) and renders a brand new example in that style. [Repo](https://github.com/amjadoff/claude-copy-style) | `/plugin install copy-style@ai-creator-toolkit` |
+| **Copy Style** `v1.1.1` | Reads any video frame by frame, writes its style card (hex colours, type, motion, rhythm, signature moves) and renders a brand new example in that style. [Repo](https://github.com/amjadoff/claude-copy-style) | `/plugin install copy-style@ai-creator-toolkit` |
 
 **Add the marketplace:** on claude.ai, Customize → Plugins → Add → Add marketplace → `amjadoff/ai-creator-toolkit`. In Claude Code: `/plugin marketplace add amjadoff/ai-creator-toolkit`.
 

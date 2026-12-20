@@ -13,7 +13,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/amjadoff/claude-copy-style.git",
-        "ref": "v1.1.0"
+        "ref": "v1.1.1"
       },
       "description": "انسخ ستايل أي فيديو: Claude بيقرا الفيديو لقطة لقطة، بيكتبلك كرت الستايل (الألوان بأكوادها، الخط، الحركة، الإيقاع، الحركات المميزة) وبيعملك فيديو جديد بنفس الشكل. Copy any video's editing style into a style card and a brand new example video.",
       "category": "video",

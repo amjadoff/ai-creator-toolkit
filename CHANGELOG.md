@@ -2,8 +2,9 @@
 
 New tools and updates in the AI Creator Toolkit marketplace.
 
-## Unreleased
+## 2026-12-20 · Copy Style 1.1.1
 
+- **Copy Style 1.1.1:** new look, new real example and new plugin icon. [Release notes](https://github.com/amjadoff/claude-copy-style/releases/tag/v1.1.1)
 - **New look:** the store page now uses the dark-blue and yellow style of my reels, with a new Copy Style demo.
 
 ## 2026-12-20
