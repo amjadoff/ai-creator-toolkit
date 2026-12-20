@@ -1,6 +1,6 @@
 <div dir="rtl">
 
-<p align="center"><img src="assets/hero.png" alt="AI Creator Toolkit: أدوات Claude لصنّاع المحتوى العربي. ضيف المتجر مرة وحدة، وكل أداة جديدة بتوصلك لحالها" width="100%"></p>
+<p align="center"><img src="assets/hero.jpg" alt="AI Creator Toolkit: أدوات Claude لصنّاع المحتوى العربي. ضيف المتجر مرة وحدة، وكل أداة جديدة بتوصلك لحالها" width="100%"></p>
 
 <p align="center"><b>أدوات جاهزة لـ Claude، مصنوعة لصنّاع المحتوى العربي.</b><br>
 تضيف المتجر مرة وحدة، وكل أداة جديدة أو تحديث بيوصلك لحاله. مجاني ومفتوح المصدر.</p>
@@ -17,10 +17,10 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Claude-plugin%20marketplace-4DA3FF?style=flat" alt="Claude plugin marketplace">
-  <img src="https://img.shields.io/badge/tools-1-8B5CF6?style=flat" alt="1 tool">
-  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue.svg?style=flat" alt="MIT license"></a>
-  <a href="https://www.instagram.com/amjad.mp4/"><img src="https://img.shields.io/badge/follow-@amjad.mp4-E4405F?style=flat&logo=instagram&logoColor=white" alt="Follow @amjad.mp4"></a>
+  <img src="https://img.shields.io/badge/Claude-plugin%20marketplace-FFD84D?style=flat&labelColor=0E1626" alt="Claude plugin marketplace">
+  <img src="https://img.shields.io/badge/tools-1-2E8BEA?style=flat&labelColor=0E1626" alt="1 tool">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-2E8BEA?style=flat&labelColor=0E1626" alt="MIT license"></a>
+  <a href="https://www.instagram.com/amjad.mp4/"><img src="https://img.shields.io/badge/follow-@amjad.mp4-FFD84D?style=flat&logo=instagram&logoColor=FFD84D&labelColor=0E1626" alt="Follow @amjad.mp4"></a>
 </p>
 
 ---
@@ -54,7 +54,7 @@
 
 ## 🚀 التثبيت: 3 خطوات
 
-<p align="center"><img src="assets/start-steps.png" width="100%" alt="1 ضيف المتجر amjadoff/ai-creator-toolkit من claude.ai. 2 ضيف Copy Style وشغّل التحديث التلقائي. 3 عطي Claude فيديو بيعجبك"></p>
+<p align="center"><img src="assets/start-steps.jpg" width="100%" alt="1 ضيف المتجر amjadoff/ai-creator-toolkit من claude.ai. 2 ضيف Copy Style وشغّل التحديث التلقائي. 3 عطي Claude فيديو بيعجبك"></p>
 
 ### 1️⃣ ضيف المتجر: مرة وحدة بس
 
